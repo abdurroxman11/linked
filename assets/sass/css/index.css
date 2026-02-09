@@ -1,0 +1,150 @@
+.header{
+    position: fixed;
+    width: 100%;
+    height: 80px;
+    background-color:#f1eded;     
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.header__nav{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+}
+.header__nav_logo{
+   width: 150px;
+   height: 40px;
+}
+.img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+.list_item{
+    display: flex;
+    gap: 65px;
+}
+.list_item1{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    color: #00000099;
+    font-size: 30px;
+    transition: all 0.3s ease;
+}
+.list_item1:hover{
+    color: #00ACFF;
+    cursor: pointer;
+}
+.form{
+    max-width: 350px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    overflow: hidden;
+   position: relative;
+   border: none;
+}
+.form__inp{
+    width: 100%;
+    height: 100%;
+    border: none;
+     background-color: #F6F6F6;
+
+}
+.form__btn{
+    position: absolute;
+    right: 0;
+    border: none;
+    width: 40px;
+    height: 100%;
+    background-color: #00ACFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form__inp ::placeholder{
+    font-size: 16px;
+}
+.intro{
+    width: 100%;
+    position: absolute;
+    margin-top: 90px;
+   position: absolute;
+   flex: 1;
+}
+.intro__content {
+    display: flex;
+    gap: 30px;
+}
+.inrto_content_info {
+   width: 250px;
+   background-color:;
+   position: sticky;
+   top: 0;
+   height: 70vh;
+}
+.wrap{
+    width: 250px;
+    height: 165px;
+    border-radius: 10px;
+    
+
+}
+.info_img{
+    width: 250px;
+    height: auto;
+
+}
+.info_img2{
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    margin-top: -30px;
+    
+    
+}
+.text{
+    margin-left: 50px;
+    margin-top: -45px;
+}
+.info_h2{
+    font-size: 24px;
+    font-weight: 400;
+    color: #000000;
+    padding: 0;
+}
+.info_p{
+    font-size: 18px;
+    padding: ;
+    font-weight: 400;
+    color: rgb(100, 100, 100);
+}
+.footer_p{
+    color: #00000075;
+    font-size: 14px;
+    font-weight: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.b{
+    
+}
+.intro_content_main{
+  flex: 1;
+  background-color: red; 
+}
+.intro_content_wrap{
+     width: 250px;
+   background-color: red;
+   position: sticky;
+   top: 0;
+   height: 70vh; 
+}
